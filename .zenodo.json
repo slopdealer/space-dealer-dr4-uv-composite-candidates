@@ -1,0 +1,27 @@
+{
+  "title": "Three ultraviolet-bright candidates for unresolved white dwarf and cool star pairs",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Three Gaia sources have red optical colours and a strong ultraviolet signal. Adding a white dwarf template to a cool star reduced the error on withheld wavelengths by 63% to 76%. Spectroscopy can test whether the light comes from two stars.",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute"
+    }
+  ],
+  "keywords": [
+    "Gaia",
+    "ultraviolet",
+    "binary stars",
+    "white dwarfs",
+    "photometry"
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-050/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

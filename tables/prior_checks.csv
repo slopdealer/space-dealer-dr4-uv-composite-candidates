@@ -1,0 +1,4 @@
+source_id,pa_query_ra_deg,pa_query_dec_deg,pa_simbad_radius_arcsec,pa_vizier_radius_arcsec,pa_checked_utc,pa_simbad_status,pa_vsx_status,pa_asassn_status,pa_ztf_chen_status,pa_msc_status,pa_zenodo_status,pa_zenodo_hits,pa_check_status
+2159582777032085760,277.9029142817313,61.26600073034171,20.0,5.0,2026-12-11T22:14:21.774556+00:00,checked_empty,checked_empty,checked_empty,checked_empty,checked_empty,checked_empty,0,complete
+3960793689043290240,188.30539622017812,26.198476053580265,20.0,5.0,2026-12-11T22:14:21.774556+00:00,checked_empty,checked_empty,checked_empty,checked_empty,checked_empty,checked_empty,0,complete
+2256157075188271616,282.9896635517908,68.50956704139465,20.0,5.0,2026-12-11T22:14:21.774556+00:00,checked_empty,checked_empty,checked_empty,checked_empty,checked_empty,checked_empty,0,complete

@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    ".gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+    ".zenodo.json": "2817ee88335cf358e90c2e236931f00b031679fe3af19d4c6230d27bcb6c9bf5",
+    "CITATION.cff": "f3a495626bf3cdbac78e91e5602e019fd956a49fcce21152c2c61e0d99a3e558",
+    "figures/spectra.png": "d41e68c86375273a4c0712e457c9118a896e0b9107b110a63979661f6046bd8a",
+    "LICENSE": "9c338479c4bfb7c9fe5cdd569fc7e3818925b00e4d4d066cb7931078d49778ae",
+    "README.md": "259d56e7ed07f979dbed23b49cb7fb3fe415674a329fe25720dd41bf0dbca479",
+    "refit.py": "76c1db644e8919b909c5a7129345c202762c8f1917281c3167ad4e4e284cf80c",
+    "tables/candidates.csv": "6d634ccb7d88b8b2442e0ced754d7997e708187f186024ad684a2ab87dc6f2c3",
+    "tables/catalogue_checks.csv": "13f8dee67b1b116db071fd169f43adc8a651531f1cb5548b43bb25af2941a164",
+    "tables/comparison_stars.csv": "ac5dbe112bf33b89c4c36dd4bc107e43c887bab50da6533098c44cd640cb8154",
+    "tables/fits.csv": "0f8ced2cec3ddca91ab9804337ee39110d2050862adfea44d2f377ad494e2a15",
+    "tables/gaia_dr3.csv": "87d121c1b93579d7f95c07543f6f1c81edb86b45e70651cd88821383721eef70",
+    "tables/optical.csv": "2a0f14a2f7795e1dc01ec360207268ecce22dd956685183255eb0cf7e4c74f0b",
+    "tables/ordinary_only.csv": "f6fe1c1e9763728ec564b79b9f6437f22d6d35d2cc5d540483bb3493d1040dde",
+    "tables/prior_checks.csv": "484b9917fb2ea13991bbc866632c102c376317d4b30af5bd0b883d912af4276b",
+    "tables/xp.csv": "d16f9ce637c8f50341bffb307447289c824d64628cd3219ee85ea9e7ee1fe229",
+    "verify_as050.py": "c90b3ce2588c0993770e0ec527333b11a0ab69bf0a3874d3e0e3bbf2567f2c3c"
+  }
+}
